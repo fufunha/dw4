@@ -1,4 +1,19 @@
-.bloco{
+.divfundo{
+background-color: blue;
+width: 100%;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
 
+}
+
+.divtela{
+
+    background-color: aliceblue;
+    width: 500px;
+    height: 700px;
+    display: flex;
+    border-radius: 3%;
     
 }
