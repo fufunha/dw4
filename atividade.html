@@ -7,8 +7,34 @@
     <link rel="stylesheet" href="atividade.css">
 </head>
 <body>
-    <div class="divfundo" >
-        <div class="divtela">
+    
+
+            <div class="container"> 
+                <h2>Criar Conta</h2>
+                <form>
+                    <div class="username">
+                        <label for="username">Nome de Usuário:</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+
+                    <div class="email">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+        
+                    <div class="password">
+                        <label for="password">Senha:</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+        
+                    <div class="confirm-password">
+                        <label for="confirm-password">Confirmar Senha:</label>
+                        <input type="password" id="confirm-password" name="confirm-password" required>
+                    </div>
+                    <div class="button">
+                        <button type="submit">Cadastrar</button>
+                    </div>
+                </form>
             </div>
     
 </body>
